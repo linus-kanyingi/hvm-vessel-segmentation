@@ -1,0 +1,6 @@
+nnU-Net         = nnUNet_results/Dataset501_HVM/nnUNetTrainer_save10__nnUNetPlans__3d_fullres/fold_0/validation
+ResEnc L        = nnUNet_results/Dataset501_HVM/nnUNetTrainer_save10__nnUNetResEncUNetLPlans__3d_fullres/fold_0/validation
+Skeleton Recall = nnUNet_results/Dataset501_HVM/nnUNetTrainerSkeletonRecall_save10__nnUNetPlans__3d_fullres/fold_0/validation
+SwinUNETR       = nnUNet_results/Dataset501_HVM/nnUNetTrainerSwinUNETR__nnUNetPlans__3d_fullres/fold_0/validation
+SegResNet       = nnUNet_results/Dataset501_HVM/nnUNetTrainerSegResNet__nnUNetPlans__3d_fullres/fold_0/validation
+MedNeXt         = nnUNet_results/Dataset501_HVM/nnUNetTrainerMedNeXt__nnUNetPlans__3d_fullres/fold_0/validation

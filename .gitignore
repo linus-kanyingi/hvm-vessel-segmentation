@@ -1,0 +1,14 @@
+# ignore everything at the top level, then allow only code, splits and small results
+/*
+!/.gitignore
+!/README.md
+!/scripts/
+!/splits/
+!/results/
+!/models_*.txt
+/results/cache/
+*.nii
+*.nii.gz
+*.npz
+*.pth
+*.zip

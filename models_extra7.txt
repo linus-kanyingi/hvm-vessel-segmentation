@@ -1,0 +1,6 @@
+nnU-Net         = predictions/extra7_nnUNet
+ResEnc L        = predictions/extra7_ResEncL
+Skeleton Recall = predictions/extra7_SkeletonRecall
+SwinUNETR       = predictions/extra7_SwinUNETR
+MedNeXt         = predictions/extra7_MedNeXt
+SegResNet       = predictions/extra7_SegResNet

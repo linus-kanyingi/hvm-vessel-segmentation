@@ -1,0 +1,25 @@
+model,metric,diff,ci_low,ci_high,improved,p_wilcoxon,C1,C2
+ResEnc L,hep_dice,0.0012,-0.0061,0.0088,4/7,0.8125,,0.0012
+ResEnc L,hep_cldice,0.0022,-0.0085,0.0123,4/7,0.8125,,0.0022
+ResEnc L,hep_skel_recall,-0.0067,-0.0276,0.0133,3/7,0.5625,,-0.0067
+ResEnc L,por_dice,-0.0039,-0.0105,0.0019,3/7,0.4688,,-0.0039
+ResEnc L,por_cldice,-0.0069,-0.0187,0.0045,3/7,0.2969,,-0.0069
+ResEnc L,por_skel_recall,-0.0019,-0.0251,0.0204,3/7,1.0,,-0.0019
+Skeleton Recall,hep_dice,-0.0188,-0.0317,-0.0066,1/7,0.0312,,-0.0188
+Skeleton Recall,hep_cldice,-0.0065,-0.0244,0.0138,1/7,0.2188,,-0.0065
+Skeleton Recall,hep_skel_recall,0.0857,0.0743,0.099,7/7,0.0156,,0.0857
+Skeleton Recall,por_dice,-0.0232,-0.036,-0.011,1/7,0.0312,,-0.0232
+Skeleton Recall,por_cldice,-0.0088,-0.0216,0.0041,2/7,0.375,,-0.0088
+Skeleton Recall,por_skel_recall,0.1031,0.0991,0.1069,7/7,0.0156,,0.1031
+SwinUNETR,hep_dice,-0.0083,-0.0166,0.0016,1/7,0.1562,,-0.0083
+SwinUNETR,hep_cldice,-0.0169,-0.0299,-0.0051,1/7,0.0469,,-0.0169
+SwinUNETR,hep_skel_recall,-0.0388,-0.0513,-0.0268,0/7,0.0156,,-0.0388
+SwinUNETR,por_dice,-0.0078,-0.0111,-0.0043,1/7,0.0312,,-0.0078
+SwinUNETR,por_cldice,-0.0148,-0.0233,-0.0071,0/7,0.0156,,-0.0148
+SwinUNETR,por_skel_recall,-0.0238,-0.0347,-0.0137,0/7,0.0156,,-0.0238
+MedNeXt,hep_dice,-0.0023,-0.0066,0.003,2/7,0.375,,-0.0023
+MedNeXt,hep_cldice,-0.0047,-0.0122,0.0033,2/7,0.375,,-0.0047
+MedNeXt,hep_skel_recall,-0.0143,-0.0279,-0.0023,2/7,0.1094,,-0.0143
+MedNeXt,por_dice,-0.0023,-0.0048,0.0,2/7,0.2969,,-0.0023
+MedNeXt,por_cldice,-0.005,-0.0099,0.0004,2/7,0.2188,,-0.005
+MedNeXt,por_skel_recall,-0.0066,-0.0184,0.0052,3/7,0.4688,,-0.0066

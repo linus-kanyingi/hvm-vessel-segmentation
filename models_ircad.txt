@@ -1,0 +1,6 @@
+nnU-Net         = predictions/ircad_fold0
+ResEnc L        = predictions/ircad_resencL_fold0
+Skeleton Recall = predictions/ircad_SR_fold0
+SegResNet = predictions/ircad_SegResNet_fold0
+MedNeXt = predictions/ircad_MedNeXt_fold0
+SwinUNETR = predictions/ircad_SwinUNETR_fold0
