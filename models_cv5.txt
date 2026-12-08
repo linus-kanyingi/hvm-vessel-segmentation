@@ -1,0 +1,2 @@
+nnU-Net = predictions/cv5_nnUNet
+Skeleton Recall = predictions/cv5_SkeletonRecall

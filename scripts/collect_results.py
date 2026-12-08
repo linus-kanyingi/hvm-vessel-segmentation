@@ -17,6 +17,7 @@ usage:
 models file: one "Name = prediction_folder" per line (# comments allowed). Missing or empty folders are skipped,
 so you can list models that are still training.
 Sets: hvm   -> GT nnUNet_preprocessed/Dataset501_HVM/gt_segmentations, no mask
+      extra7 -> GT hvm_extra7/labelsTs (7 recovered HVM Centre 2 cases, never used in training), no mask
       ircad -> GT test_ircad/labelsTs, scored inside the liver (test_ircad/liver)
 """
 import argparse
@@ -33,7 +34,7 @@ from skimage.morphology import skeletonize
 
 SETS = {'hvm': ('nnUNet_preprocessed/Dataset501_HVM/gt_segmentations', None),
         'ircad': ('test_ircad/labelsTs', 'test_ircad/liver'),
-        'extra7': ('hvm_extra7/labelsTs', None)}
+        'extra7': ('hvm_extra7/labelsTs', None)}   # 7 recovered Centre 2 cases, held out from all training
 CLS = {1: 'hep', 2: 'por'}
 RBINS = [0.5, 1.0, 1.5, 2.0, 2.5, np.inf]
 RLAB = ['0.5-1', '1-1.5', '1.5-2', '2-2.5', '>=2.5']
@@ -108,7 +109,9 @@ def main():
     ap.add_argument('--set', choices=SETS, required=True)
     ap.add_argument('--models_file', required=True)
     ap.add_argument('--baseline', default=None)
+    ap.add_argument('--tag', default='', help='suffix for output CSVs, e.g. _softens (keeps the main tables)')
     a = ap.parse_args()
+    tag = a.tag
     gt_dir, mask_dir = SETS[a.set]
     models = []
     for line in open(a.models_file):
@@ -137,7 +140,7 @@ def main():
         rows.append(r)
     summ = pd.DataFrame(rows)
     os.makedirs('results', exist_ok=True)
-    summ.to_csv(f'results/summary_{a.set}.csv', index=False)
+    summ.to_csv(f'results/summary_{a.set}{tag}.csv', index=False)
     pd.set_option('display.width', 250)
     print(f'\n=== {a.set.upper()}: mean ± sd per model ===')
     print(summ.to_string(index=False))
@@ -153,7 +156,7 @@ def main():
                 r[f'{c} {lab}'] = f'{hh.sum() / nn_.sum():.2f}' if nn_ is not None and nn_.sum() else '-'
         rr.append(r)
     rad = pd.DataFrame(rr)
-    rad.to_csv(f'results/radius_{a.set}.csv', index=False)
+    rad.to_csv(f'results/radius_{a.set}{tag}.csv', index=False)
     print(rad.to_string(index=False))
 
     # ---- paired comparison vs baseline
@@ -175,11 +178,11 @@ def main():
                                 'C1': round(cen['_C1_'], 4) if not np.isnan(cen['_C1_']) else None,
                                 'C2': round(cen['_C2_'], 4) if not np.isnan(cen['_C2_']) else None})
         pt = pd.DataFrame(out)
-        pt.to_csv(f'results/paired_{a.set}.csv', index=False)
+        pt.to_csv(f'results/paired_{a.set}{tag}.csv', index=False)
         if len(pt):
             print(pt.to_string(index=False))
-    print(f'\nwrote results/summary_{a.set}.csv, results/radius_{a.set}.csv'
-          + (f', results/paired_{a.set}.csv' if a.baseline else ''))
+    print(f'\nwrote results/summary_{a.set}{tag}.csv, results/radius_{a.set}{tag}.csv'
+          + (f', results/paired_{a.set}{tag}.csv' if a.baseline else ''))
 
 
 if __name__ == '__main__':
