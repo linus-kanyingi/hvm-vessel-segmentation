@@ -1,0 +1,5 @@
+python 3.11.18
+torch 2.5.1+cu121 (CUDA 12.1)
+nnunetv2 2.5.2
+monai 1.5.2
+GPU: NVIDIA V100 32GB (compute nodes)

@@ -1,0 +1,13 @@
+model,metric,diff,ci_low,ci_high,improved,p_wilcoxon,C1,C2
+Skeleton Recall,hep_dice,-0.0105,-0.0173,-0.0036,21/56,0.0117,-0.021,-0.0037
+Skeleton Recall,hep_cldice,-0.0055,-0.0167,0.0052,30/56,0.769,-0.0253,0.0073
+Skeleton Recall,hep_skel_recall,0.0821,0.0751,0.0888,56/56,0.0,0.0736,0.0876
+Skeleton Recall,por_dice,-0.0202,-0.0265,-0.0138,10/56,0.0,-0.0241,-0.0177
+Skeleton Recall,por_cldice,-0.0102,-0.025,0.004,28/56,0.5791,-0.0374,0.0074
+Skeleton Recall,por_skel_recall,0.1153,0.1054,0.1249,56/56,0.0,0.1061,0.1212
+Soft ensemble,hep_dice,0.0024,-0.0001,0.005,31/56,0.1272,-0.0017,0.005
+Soft ensemble,hep_cldice,0.0049,0.0002,0.0088,39/56,0.0002,0.0038,0.0056
+Soft ensemble,hep_skel_recall,0.0257,0.0233,0.0279,55/56,0.0,0.0235,0.0271
+Soft ensemble,por_dice,-0.0004,-0.0025,0.0017,26/56,0.922,-0.001,0.0
+Soft ensemble,por_cldice,0.0087,0.0048,0.0124,46/56,0.0,0.0022,0.0129
+Soft ensemble,por_skel_recall,0.0342,0.0313,0.0371,56/56,0.0,0.031,0.0363

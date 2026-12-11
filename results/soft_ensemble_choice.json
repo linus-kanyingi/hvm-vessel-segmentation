@@ -1,0 +1,14 @@
+{
+ "hep": {
+  "variant": "geo t0.4",
+  "kind": "geo",
+  "w": null,
+  "t": 0.4
+ },
+ "por": {
+  "variant": "geo t0.4",
+  "kind": "geo",
+  "w": null,
+  "t": 0.4
+ }
+}
